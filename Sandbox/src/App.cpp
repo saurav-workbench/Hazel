@@ -1,11 +1,9 @@
 ﻿#include <Hazel.h>
-#include <iostream>
-#include <ostream>
 
-class Sandbox : public hazel::application {
+class sandbox : public hazel::application {
 public:
-	Sandbox() = default;
-	~Sandbox() override = default;
+	sandbox() = default;
+	~sandbox() override = default;
 };
 
-hazel::application* hazel::create_application() { return new Sandbox(); }
+hazel::application* hazel::create_application() { return new sandbox(); }

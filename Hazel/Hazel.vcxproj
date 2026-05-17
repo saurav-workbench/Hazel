@@ -60,6 +60,8 @@
             <PreprocessorDefinitions>HZ_PLATFORM_WINDOWS;HZ_BUILD_DLL;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
             <ConformanceMode>true</ConformanceMode>
             <LanguageStandard>stdcpp20</LanguageStandard>
+            <AdditionalIncludeDirectories>$(SolutionDir)Hazel\vendor\spdlog\include;</AdditionalIncludeDirectories>
+            <AdditionalOptions>/utf-8</AdditionalOptions>
         </ClCompile>
         <Link>
             <SubSystem>Console</SubSystem>
@@ -78,6 +80,8 @@
             <PreprocessorDefinitions>HZ_PLATFORM_WINDOWS;HZ_BUILD_DLL;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
             <ConformanceMode>true</ConformanceMode>
             <LanguageStandard>stdcpp20</LanguageStandard>
+            <AdditionalIncludeDirectories>$(SolutionDir)Hazel\vendor\spdlog\include;</AdditionalIncludeDirectories>
+            <AdditionalOptions>/utf-8</AdditionalOptions>
         </ClCompile>
         <Link>
             <SubSystem>Console</SubSystem>
@@ -92,9 +96,11 @@
         <ClInclude Include="src\Hazel\Application.h"/>
         <ClInclude Include="src\Hazel\Core.h"/>
         <ClInclude Include="src\Hazel\EntryPoint.h"/>
+        <ClInclude Include="src\Hazel\Log.h"/>
     </ItemGroup>
     <ItemGroup>
         <ClCompile Include="src\Hazel\Application.cpp"/>
+        <ClCompile Include="src\Hazel\Log.cpp"/>
     </ItemGroup>
     <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets"/>
     <ImportGroup Label="ExtensionTargets">
