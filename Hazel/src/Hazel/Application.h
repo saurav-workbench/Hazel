@@ -1,10 +1,14 @@
 #pragma once
+#include "Core.h"
 
 namespace hazel {
-	class application {
+	class HAZEL_API application {
+	public:
 		application();
 		virtual ~application();
 
-		static void run();
+		void run();
 	};
+
+	application* create_application();
 } // namespace hazel
