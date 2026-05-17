@@ -363,5 +363,5 @@ MigrationBackup/
 FodyWeavers.xsd
 
 .idea/
-.bin-int/
-.bin/
+bin/
+bin-int/
