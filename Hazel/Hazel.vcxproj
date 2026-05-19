@@ -70,6 +70,9 @@
         <Manifest>
             <EnableSegmentHeap>true</EnableSegmentHeap>
         </Manifest>
+        <PostBuildEvent>
+            <Command>copy /Y "$(TargetPath)" "$(SolutionDir)bin\$(Configuration)-$(Platform)\Sandbox\"</Command>
+        </PostBuildEvent>
     </ItemDefinitionGroup>
     <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
         <ClCompile>
@@ -90,6 +93,9 @@
         <Manifest>
             <EnableSegmentHeap>true</EnableSegmentHeap>
         </Manifest>
+        <PostBuildEvent>
+            <Command>copy /Y "$(TargetPath)" "$(SolutionDir)bin\$(Configuration)-$(Platform)\Sandbox\"</Command>
+        </PostBuildEvent>
     </ItemDefinitionGroup>
     <ItemGroup>
         <ClInclude Include="src\Hazel.h"/>

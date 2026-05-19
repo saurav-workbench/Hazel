@@ -4,7 +4,8 @@
 
 extern hazel::application* hazel::create_application();
 
-inline int main(int argc, char** argv) {
+// ReSharper disable once CppNonInlineFunctionDefinitionInHeaderFile
+int main(int argc, char** argv) {
 	hazel::log::init();
 	HZ_CORE_WARN("Initialized Log!");
 	HZ_INFO("Initialized Log!");
